@@ -1,0 +1,26 @@
+{
+  "abi": 1,
+  "id": "mac-notify",
+  "name": "mac-notify",
+  "version": "2.0.0",
+  "description": "Now Playing desktop notifications on macOS with local and YouTube album art.",
+  "permissions": ["exec", "fs", "notify"],
+  "events": [
+    "app.start",
+    "app.quit",
+    "track.change",
+    "playback.state",
+    "playback.stop",
+    "queue.end"
+  ],
+  "commands": ["test"],
+  "fields": [
+    {"key": "notifier", "label": "Notifier"},
+    {"key": "sound", "label": "Sound"},
+    {"key": "group", "label": "Notification group"},
+    {"key": "queue_end", "label": "Notify when the queue ends"},
+    {"key": "play_start", "label": "Notify when playback starts"},
+    {"key": "debounce", "label": "Debounce seconds"},
+    {"key": "art", "label": "Album art"}
+  ]
+}

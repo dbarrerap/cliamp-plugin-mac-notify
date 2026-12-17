@@ -1,0 +1,42 @@
+{
+  "intro": "Choose how cliamp announces the current track on macOS.",
+  "needs": [
+    "terminal-notifier installed with brew, or the built-in osascript fallback",
+    "terminal-notifier, osascript and ffmpeg allowed in [plugins] allowed_binaries"
+  ],
+  "next": "Play a track, then check the notification or run cliamp plugins logs mac-notify.",
+  "fields": {
+    "notifier": {
+      "default": "auto",
+      "choices": ["auto", "terminal-notifier", "osascript"],
+      "help": "auto prefers terminal-notifier and falls back to osascript."
+    },
+    "sound": {
+      "default": "",
+      "help": "A macOS sound name such as Glass. Empty is silent."
+    },
+    "group": {
+      "default": "mac-notify",
+      "help": "terminal-notifier group. Empty stacks notifications instead of replacing them."
+    },
+    "queue_end": {
+      "default": "false",
+      "choices": ["false", "true"],
+      "help": "Notify when the queue runs out of tracks."
+    },
+    "play_start": {
+      "default": "true",
+      "choices": ["true", "false"],
+      "help": "Notify when playback starts after a pause or stop."
+    },
+    "debounce": {
+      "default": "2",
+      "help": "Seconds to wait after a track change. 0 disables the debounce."
+    },
+    "art": {
+      "default": "auto",
+      "choices": ["auto", "on", "off"],
+      "help": "auto shows local covers and YouTube thumbnails when available."
+    }
+  }
+}
